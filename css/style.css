@@ -55,8 +55,7 @@ a:hover {
   color: #fff;
   background:
     linear-gradient(rgba(35, 18, 10, 0.65), rgba(35, 18, 10, 0.65)),
-    url("https://namnvdev.github.io/tlu.cse122/examination/midterm/ex03-coffee/assets/images/item-01.jpg")
-      center / cover var(--coffee);
+    url("../item-01.jpg") center / cover no-repeat;
 }
 .hero h1 {
   font-size: clamp(2rem, 5vw, 3.5rem);
