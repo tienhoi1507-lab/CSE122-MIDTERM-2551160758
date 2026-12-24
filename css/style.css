@@ -1,0 +1,90 @@
+:root {
+  --coffee: #5b3422;
+  --crema: #c98b4b;
+  --milk: #fbf8f5;
+  --leaf: #5f7d4f;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  background: var(--milk);
+  color: #2d211b;
+}
+section,
+footer {
+  scroll-margin-top: 90px;
+}
+h1,
+h2 {
+  font-family: Georgia, serif;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+a:hover {
+  color: var(--crema);
+}
+.site-header {
+  background: #fff;
+  border-bottom: 3px solid var(--coffee);
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 700;
+  font-size: 1.25rem;
+}
+.logo {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: var(--coffee);
+  color: #fff;
+  font-size: 0.75rem;
+}
+.badge {
+  background: var(--leaf);
+}
+.hero {
+  padding: 7rem 0;
+  color: #fff;
+  background:
+    linear-gradient(rgba(35, 18, 10, 0.65), rgba(35, 18, 10, 0.65)),
+    url("https://namnvdev.github.io/tlu.cse122/examination/midterm/ex03-coffee/assets/images/item-01.jpg")
+      center / cover var(--coffee);
+}
+.hero h1 {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  max-width: 16ch;
+}
+.btn-coffee {
+  background: var(--coffee);
+  border-color: var(--coffee);
+  color: #fff;
+}
+.btn-coffee:hover {
+  background: var(--crema);
+  border-color: var(--crema);
+  color: #fff;
+}
+.product img {
+  height: 230px;
+  object-fit: cover;
+}
+.price {
+  color: var(--coffee);
+  font-weight: 700;
+  font-size: 1.2rem;
+}
+.table {
+  min-width: 560px;
+}
+footer {
+  background: var(--coffee);
+  color: #fff;
+}
