@@ -1,89 +1,186 @@
-:root {
-  --coffee: #5b3422;
-  --crema: #c98b4b;
-  --milk: #fbf8f5;
-  --leaf: #5f7d4f;
-}
 html {
   scroll-behavior: smooth;
 }
 body {
-  background: var(--milk);
-  color: #2d211b;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
 }
-section,
-footer {
-  scroll-margin-top: 90px;
-}
-h1,
-h2 {
-  font-family: Georgia, serif;
-}
-a {
+a,
+a:hover {
   color: inherit;
   text-decoration: none;
 }
-a:hover {
-  color: var(--crema);
+section,
+footer {
+  scroll-margin-top: 75px;
 }
-.site-header {
+@media (min-width: 1200px) {
+  .container {
+    max-width: 1010px;
+  }
+}
+
+header {
   background: #fff;
-  border-bottom: 3px solid var(--coffee);
+  border-bottom: 1px solid #ddd;
+  padding: 12px 0;
 }
-.brand {
+.menu {
+  display: flex;
+  gap: 30px;
+  font-weight: bold;
+}
+.menu a {
+  padding: 8px 0;
+  border-bottom: 2px solid transparent;
+}
+.menu a:hover,
+.menu a.active {
+  color: #97400b;
+  border-color: #97400b;
+}
+.cart-link {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 7px 12px;
+  font-weight: bold;
+}
+#cart-count {
+  display: inline-block;
+  min-width: 21px;
+  margin-left: 6px;
+  border-radius: 50px;
+  background: #97400b;
+  color: #fff;
+  text-align: center;
+  font-size: 12px;
+  line-height: 21px;
+}
+
+.hero {
+  min-height: 350px;
   display: flex;
   align-items: center;
-  gap: 0.5rem;
-  font-weight: 700;
-  font-size: 1.25rem;
-}
-.logo {
-  display: grid;
-  place-items: center;
-  width: 42px;
-  height: 42px;
-  border-radius: 50%;
-  background: var(--coffee);
-  color: #fff;
-  font-size: 0.75rem;
-}
-.badge {
-  background: var(--leaf);
-}
-.hero {
-  padding: 7rem 0;
   color: #fff;
   background:
-    linear-gradient(rgba(35, 18, 10, 0.65), rgba(35, 18, 10, 0.65)),
-    url("../item-01.jpg") center / cover no-repeat;
+    linear-gradient(90deg, rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0) 65%),
+    url("../assets/banner.jpg") center / cover;
 }
 .hero h1 {
-  font-size: clamp(2rem, 5vw, 3.5rem);
-  max-width: 16ch;
+  max-width: 470px;
+  font-size: 38px;
+  font-weight: bold;
 }
+.hero p {
+  font-size: 16px;
+}
+
 .btn-coffee {
-  background: var(--coffee);
-  border-color: var(--coffee);
+  background: #97400b;
   color: #fff;
+  font-weight: bold;
+  padding: 9px 16px;
 }
 .btn-coffee:hover {
-  background: var(--crema);
-  border-color: var(--crema);
+  background: #48240f;
   color: #fff;
+}
+
+.title {
+  text-align: center;
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+.title::after {
+  content: "";
+  display: block;
+  width: 40px;
+  height: 3px;
+  margin: 8px auto 0;
+  background: #97400b;
+}
+.product {
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
 }
 .product img {
-  height: 230px;
-  object-fit: cover;
+  height: 175px;
+  object-fit: contain;
+  padding-top: 4px;
+}
+.product h3 {
+  font-size: 16px;
+  font-weight: bold;
 }
 .price {
-  color: var(--coffee);
-  font-weight: 700;
-  font-size: 1.2rem;
+  color: #97400b;
+  font-weight: bold;
+  font-size: 17px;
+}
+
+.order {
+  background: #fff8ef;
+}
+.box {
+  height: 100%;
+  background: #fff;
+  border: 1px solid #e5e5e5;
+  border-radius: 10px;
+  padding: 18px;
+}
+.box h2 {
+  color: #48240f;
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 16px;
 }
 .table {
-  min-width: 560px;
+  font-size: 12px;
+  white-space: nowrap;
 }
+.table thead {
+  background: #f0f3f6;
+}
+.table td img {
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+  margin-right: 8px;
+}
+.qty {
+  display: inline-flex;
+  gap: 6px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 0 3px;
+}
+.qty button,
+.remove {
+  border: 0;
+  background: none;
+}
+.remove {
+  color: #a22;
+}
+.form-label {
+  font-size: 12px;
+  font-weight: bold;
+}
+
 footer {
-  background: var(--coffee);
+  background: #48240f;
   color: #fff;
+  padding: 20px 0 10px;
+  font-size: 12px;
+}
+footer h3 {
+  font-size: 15px;
+  font-weight: bold;
+}
+.copy {
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  margin: 18px 0 0;
+  padding-top: 10px;
+  text-align: center;
 }
